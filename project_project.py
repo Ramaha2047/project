@@ -1,5 +1,5 @@
-import pygame
-import random
+from pygame import *
+from random import *
 import math
 import sys
 
